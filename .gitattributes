@@ -1,0 +1,7 @@
+# Normaliza os fins de linha (LF) para evitar conflitos entre Windows, macOS e Linux
+* text=auto eol=lf
+
+# Ficheiros binários
+*.png binary
+*.jpg binary
+*.ico binary
