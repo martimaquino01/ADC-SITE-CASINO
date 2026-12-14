@@ -1,0 +1,132 @@
+---
+sidebar_position: 2
+title: Instalação
+description: Requisitos e passos para instalar e executar a aplicação Gestão do Casino.
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+A aplicação não usa bibliotecas externas: basta ter o **Python** instalado.
+
+## Requisitos
+
+| Requisito | Versão | Notas |
+| :-- | :-- | :-- |
+| Python | 3.8 ou superior | Testado com o Python 3.13. Já inclui o SQLite |
+| Terminal | — | Linha de comandos, PowerShell, Terminal do macOS… |
+| Git | qualquer | Opcional, apenas para clonar o repositório |
+
+Para confirmar a versão do Python instalada:
+
+<Tabs groupId="sistema" queryString>
+  <TabItem value="windows" label="Windows" default>
+
+```powershell
+py --version
+```
+
+  </TabItem>
+  <TabItem value="unix" label="macOS / Linux">
+
+```bash
+python3 --version
+```
+
+  </TabItem>
+</Tabs>
+
+:::tip[No Windows]
+Se o comando `python` abrir a Microsoft Store, use o lançador **`py`**, instalado juntamente com o Python.
+:::
+
+## 1. Obter o código
+
+Obtenha o código-fonte da aplicação (com `git clone` ou descarregando o ZIP do repositório) e abra um terminal na pasta que contém o ficheiro `main.py`:
+
+```bash
+cd "Programa - Gestão do Casino"
+```
+
+## 2. Executar
+
+<Tabs groupId="sistema" queryString>
+  <TabItem value="windows" label="Windows" default>
+
+```powershell
+py main.py
+```
+
+  </TabItem>
+  <TabItem value="unix" label="macOS / Linux">
+
+```bash
+python3 main.py
+```
+
+  </TabItem>
+</Tabs>
+
+Na primeira execução é criada a base de dados `casino.db` e uma conta de administrador predefinida:
+
+```text title="Primeira execução"
+  Default administrator created -> username: admin | password: admin123
+  Please change this password after logging in.
+
+==================================================
+  CASINO MANAGEMENT SYSTEM - LOGIN
+==================================================
+Username:
+```
+
+A partir daqui, siga os [primeiros passos](./primeiros-passos.md).
+
+## Executar um módulo isoladamente
+
+Cada módulo pode ser executado sozinho, o que é útil durante o desenvolvimento e os testes (no Windows, use `py` em vez de `python`):
+
+```bash
+python customers/customers.py              # clientes
+python games_tables/games_tables.py        # jogos e mesas
+python finance_reports/finance_reports.py  # finanças e relatórios
+python employees/employees.py              # funcionários (pede login)
+python core/db.py                          # apenas cria a base de dados
+```
+
+:::note
+Os módulos de clientes, jogos e finanças abrem diretamente, sem login. Em utilização normal, entre sempre pelo `main.py`.
+:::
+
+## Recomeçar com a base de dados vazia
+
+Para voltar ao estado inicial, apague o ficheiro `casino.db`. Será criado de novo na próxima execução.
+
+:::danger[Atenção]
+Apagar a base de dados elimina **todos** os funcionários, clientes, sessões e transações. Esta operação não pode ser desfeita.
+:::
+
+<Tabs groupId="sistema" queryString>
+  <TabItem value="windows" label="Windows" default>
+
+```powershell
+Remove-Item casino.db
+```
+
+  </TabItem>
+  <TabItem value="unix" label="macOS / Linux">
+
+```bash
+rm casino.db
+```
+
+  </TabItem>
+</Tabs>
+
+## Lista de verificação
+
+- [ ] Python 3.8 ou superior instalado
+- [ ] Terminal aberto na pasta do `main.py`
+- [ ] Primeiro login feito com a conta `admin`
+- [ ] Palavra-passe do administrador alterada
