@@ -35,6 +35,15 @@ const config = {
     locales: ['pt-PT'],
   },
 
+  // Markdown: diagramas Mermaid e verificação dos links entre ficheiros .md
+  markdown: {
+    mermaid: true,
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
+  themes: ['@docusaurus/theme-mermaid'],
+
   presets: [
     [
       'classic',
@@ -42,6 +51,8 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
+          editUrl: `${SITE_REPO_URL}/tree/main/`,
+          showLastUpdateTime: true, // data da última alteração, lida do Git
         },
         blog: false,
         theme: {
@@ -83,9 +94,18 @@ const config = {
       footer: {
         copyright: `© ${new Date().getFullYear()} Gestão do Casino`,
       },
+      docs: {
+        sidebar: {
+          hideable: true, // permite esconder a barra lateral
+        },
+      },
+      mermaid: {
+        theme: {light: 'neutral', dark: 'dark'},
+      },
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
+        additionalLanguages: ['bash', 'powershell', 'sql'],
       },
     }),
 };
