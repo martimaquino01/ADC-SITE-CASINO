@@ -51,6 +51,13 @@
   --site-border: #222b28;
   --site-muted: #9aa5a1;
 
+  /* fundos das admonições mais discretos no modo escuro */
+  --ifm-color-secondary-contrast-background: rgb(255 255 255 / 0.05);
+  --ifm-color-success-contrast-background: rgb(52 211 153 / 0.08);
+  --ifm-color-info-contrast-background: rgb(84 199 236 / 0.08);
+  --ifm-color-warning-contrast-background: rgb(255 186 0 / 0.08);
+  --ifm-color-danger-contrast-background: rgb(250 56 62 / 0.08);
+
   --docusaurus-highlighted-code-line-bg: rgb(52 211 153 / 0.12);
 }
 
@@ -91,10 +98,26 @@ h3 {
 }
 
 /* ---------- Conteúdo em markdown ---------- */
+/* Sem ligaduras no código: o output do terminal aparece tal como é (ex.: "->") */
+code,
+pre {
+  font-variant-ligatures: none;
+}
+
 /* Blocos de código com contorno discreto em vez de sombra */
 .theme-code-block {
   border: 1px solid var(--site-border);
   box-shadow: none;
+}
+
+/* Admonições sem sombra */
+.alert {
+  --ifm-alert-shadow: none;
+}
+
+/* Espaço entre os diagramas Mermaid e o texto seguinte */
+.docusaurus-mermaid-container {
+  margin-bottom: var(--ifm-leading);
 }
 
 /* Cabeçalho das tabelas destacado com a cor de superfície */
