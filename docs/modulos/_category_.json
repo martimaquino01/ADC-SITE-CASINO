@@ -1,0 +1,10 @@
+{
+  "label": "Módulos",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "slug": "/modulos",
+    "title": "Módulos",
+    "description": "A aplicação está dividida em quatro módulos, um por cada área do casino. Cada módulo corresponde a uma opção do menu principal."
+  }
+}
