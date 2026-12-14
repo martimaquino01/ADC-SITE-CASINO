@@ -10,6 +10,17 @@ A **Gestão do Casino** (*Casino Management System*) é uma aplicação de conso
 
 Tudo funciona através de menus numerados, diretamente no terminal — sem janelas, sem browser e sem instalações complicadas.
 
+## O que permite fazer
+
+| Módulo | Principais funcionalidades |
+| :-- | :-- |
+| [Funcionários e acessos](./modulos/funcionarios.md) | Funcionários, funções, permissões e palavras-passe |
+| [Clientes e jogadores](./modulos/clientes.md) | Ficha de cliente, estados de conta, saldo e histórico |
+| [Jogos e mesas](./modulos/jogos-e-mesas.md) | Catálogo de jogos, mesas, croupiers e sessões de jogo |
+| [Finanças e relatórios](./modulos/financas-e-relatorios.md) | Transações, despesas, relatórios e estatísticas |
+
+Cada módulo implementa as quatro operações **CRUD** — criar, consultar, atualizar e remover — sobre os seus dados.
+
 ## Características
 
 - **Zero dependências** — usa apenas a biblioteca padrão do Python.
@@ -32,3 +43,4 @@ Tudo funciona através de menus numerados, diretamente no terminal — sem janel
 
 1. [Instale e execute](./instalacao.mdx) a aplicação.
 2. Siga os [primeiros passos](./primeiros-passos.md) para preparar o casino.
+3. Consulte o guia de cada [módulo](/docs/modulos).
