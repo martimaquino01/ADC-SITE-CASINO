@@ -1,0 +1,10 @@
+{
+  "label": "Documentação técnica",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "/tecnico",
+    "title": "Documentação técnica",
+    "description": "Como a aplicação está construída: organização do código, base de dados e segurança."
+  }
+}
