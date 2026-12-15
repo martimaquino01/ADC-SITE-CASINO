@@ -1,0 +1,26 @@
+# Etiquetas permitidas nos artigos do blog (outras fazem falhar a compilação)
+
+lancamento:
+  label: Lançamento
+  permalink: /lancamento
+  description: Novas versões da aplicação
+
+funcionalidades:
+  label: Funcionalidades
+  permalink: /funcionalidades
+  description: O que a aplicação faz e como usar
+
+seguranca:
+  label: Segurança
+  permalink: /seguranca
+  description: Proteção de dados e de acessos
+
+financas:
+  label: Finanças
+  permalink: /financas
+  description: Transações, relatórios e estatísticas
+
+python:
+  label: Python
+  permalink: /python
+  description: Detalhes técnicos da implementação

@@ -54,7 +54,25 @@ const config = {
           editUrl: `${SITE_REPO_URL}/tree/main/`,
           showLastUpdateTime: true, // data da última alteração, lida do Git
         },
-        blog: false,
+        blog: {
+          blogTitle: 'Blog',
+          blogDescription: 'Novidades e bastidores da aplicação Gestão do Casino.',
+          blogSidebarTitle: 'Artigos recentes',
+          blogSidebarCount: 'ALL',
+          showReadingTime: true,
+          editUrl: `${SITE_REPO_URL}/tree/main/`,
+          feedOptions: {
+            type: ['rss', 'atom'],
+            xslt: true, // feeds legíveis também no browser
+            title: 'Gestão do Casino — Blog',
+            copyright: `© ${new Date().getFullYear()} Gestão do Casino`,
+          },
+          // regras que mantêm o blog consistente: etiquetas e autores só
+          // dos ficheiros tags.yml e authors.yml, e resumo em todos os artigos
+          onInlineTags: 'throw',
+          onInlineAuthors: 'throw',
+          onUntruncatedBlogPosts: 'throw',
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -83,6 +101,7 @@ const config = {
             position: 'left',
             label: 'Documentação',
           },
+          {to: '/blog', label: 'Blog', position: 'left'},
           {
             href: SITE_REPO_URL,
             position: 'right',

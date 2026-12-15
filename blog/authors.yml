@@ -1,0 +1,10 @@
+# Autores dos artigos do blog (referidos no front matter com `authors: [chave]`)
+
+equipa:
+  name: Equipa Gestão do Casino
+  title: Projeto de Ambientes de Desenvolvimento Colaborativo
+  image_url: /img/logo.svg
+
+martim:
+  name: Martim Aquino
+  title: Equipa de desenvolvimento
