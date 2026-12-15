@@ -1,0 +1,77 @@
+---
+sidebar_position: 6
+title: Perguntas frequentes
+description: Respostas às dúvidas mais comuns sobre a instalação e a utilização da aplicação.
+---
+
+# Perguntas frequentes
+
+## Instalação
+
+<details>
+<summary>Preciso de instalar alguma biblioteca?</summary>
+
+Não. A aplicação usa apenas a biblioteca padrão do Python (`sqlite3`, `hashlib`, `getpass`, …). Basta ter o [Python instalado](./instalacao.mdx#requisitos).
+
+</details>
+
+<details>
+<summary>A aplicação tem interface gráfica?</summary>
+
+Não, e é intencional: funciona apenas na consola, com menus numerados. Assim corre em qualquer computador com Python, incluindo servidores sem ambiente gráfico.
+
+</details>
+
+<details>
+<summary>Onde ficam guardados os dados?</summary>
+
+No ficheiro `casino.db`, na pasta do programa. Os relatórios guardados ficam na pasta `reports/`. Para fazer uma cópia de segurança, basta copiar o ficheiro `casino.db`.
+
+</details>
+
+## Utilização
+
+<details>
+<summary>Esqueci-me da palavra-passe do administrador. E agora?</summary>
+
+Outro funcionário com a permissão `employees.manage` pode definir uma nova em *Employees and access control → Reset employee password*.
+
+Se não existir mais ninguém com essa permissão, a única alternativa é [recomeçar com a base de dados vazia](./instalacao.mdx#recomeçar-com-a-base-de-dados-vazia) — o que apaga todos os dados.
+
+</details>
+
+<details>
+<summary>Porque é que não consigo apagar um cliente?</summary>
+
+Um cliente só pode ser apagado se tiver saldo 0 € e nenhum histórico de transações ou sessões de jogo. Caso contrário, use a ação **deactivate**, que mantém os registos. Veja [Desativar ou apagar?](./modulos/clientes.md#desativar-ou-apagar)
+
+</details>
+
+<details>
+<summary>Porque é que um cliente não consegue jogar nem fazer depósitos?</summary>
+
+Só clientes com o estado `active` podem jogar e movimentar o saldo. Confirme o estado em *View customer details* e altere-o em *Change customer status*.
+
+</details>
+
+<details>
+<summary>Não consigo iniciar uma sessão de jogo numa mesa.</summary>
+
+Para iniciar uma sessão, a mesa tem de:
+
+1. estar `available` (não pode estar ocupada nem fechada);
+2. ter um jogo disponível;
+3. ter um croupier atribuído.
+
+</details>
+
+<details>
+<summary>Em que moeda estão os valores?</summary>
+
+Em euros. Todos os montantes são arredondados a duas casas decimais.
+
+</details>
+
+---
+
+Não encontrou a resposta? Consulte a [documentação dos módulos](/docs/modulos) ou a [documentação técnica](/docs/tecnico).
