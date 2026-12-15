@@ -1,0 +1,70 @@
+/* Janela sempre escura, como um terminal real, em ambos os temas */
+.terminal {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #1f2724;
+  border-radius: 12px;
+  background-color: #0b0f0e;
+  box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.45);
+}
+
+/* Barra de título com três pontos discretos */
+.bar {
+  display: flex;
+  align-items: center;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid #1f2724;
+  color: #7d8884;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.75rem;
+}
+
+.dots {
+  width: 10px;
+  height: 10px;
+  margin-right: 44px;
+  border-radius: 50%;
+  background-color: #2b3330;
+  box-shadow:
+    16px 0 0 #2b3330,
+    32px 0 0 #2b3330;
+}
+
+.screen {
+  margin: 0;
+  padding: 1.25rem 1.25rem 1.5rem;
+  border-radius: 0;
+  background-color: transparent;
+  color: #d5dfdb;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Letra mais pequena em ecrãs estreitos, para caber o menu inteiro */
+@media (max-width: 480px) {
+  .screen {
+    font-size: 0.68rem;
+  }
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.15em;
+  vertical-align: text-bottom;
+  background-color: #34d399;
+  animation: blink 1.1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Sem animação para quem prefere movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
+}
