@@ -115,6 +115,16 @@ pre {
   --ifm-alert-shadow: none;
 }
 
+/* Cartões dos índices de categoria: contorno fino, realçado ao passar o rato */
+a.card {
+  border: 1px solid var(--site-border);
+  box-shadow: none;
+}
+
+a.card:hover {
+  border-color: var(--ifm-color-primary);
+}
+
 /* Espaço entre os diagramas Mermaid e o texto seguinte */
 .docusaurus-mermaid-container {
   margin-bottom: var(--ifm-leading);
