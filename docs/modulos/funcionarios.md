@@ -76,3 +76,5 @@ O menu principal adapta-se a quem entra. Um croupier, por exemplo, vê apenas:
 - Ficam escondidas enquanto são escritas (num terminal real).
 - Cada funcionário pode alterar a sua (*Change my password*), indicando primeiro a atual.
 - Quem gere funcionários pode definir uma nova palavra-passe para outra pessoa (*Reset employee password*).
+
+Saiba como são guardadas em [Segurança](../tecnico/seguranca.md#palavras-passe).
