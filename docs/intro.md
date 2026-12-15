@@ -42,5 +42,5 @@ Cada módulo implementa as quatro operações **CRUD** — criar, consultar, atu
 ## Próximos passos
 
 1. [Instale e execute](./instalacao.mdx) a aplicação.
-2. Siga os [primeiros passos](./primeiros-passos.md) para preparar o casino.
+2. Siga os [primeiros passos](./primeiros-passos.mdx) para preparar o casino.
 3. Consulte o guia de cada [módulo](/docs/modulos).
