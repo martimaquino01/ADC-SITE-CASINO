@@ -104,7 +104,11 @@ const config = {
       },
       prism: {
         theme: prismThemes.github,
-        darkTheme: prismThemes.dracula,
+        // tema escuro neutro, com o mesmo fundo das superfícies do site
+        darkTheme: {
+          ...prismThemes.vsDark,
+          plain: {color: '#d4d4d4', backgroundColor: '#131917'},
+        },
         additionalLanguages: ['bash', 'powershell', 'sql'],
       },
     }),
