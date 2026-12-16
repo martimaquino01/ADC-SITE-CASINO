@@ -148,6 +148,21 @@ a.card:hover {
   background-color: transparent;
 }
 
+/* ---------- Blog ---------- */
+/* Títulos das listas de artigos: mais contidos e na cor dos títulos */
+.blog-wrapper article > header h2 {
+  font-size: 2rem;
+}
+
+.blog-wrapper article > header h2 a {
+  color: var(--ifm-heading-color);
+}
+
+.blog-wrapper article > header h2 a:hover {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
 /* Teclas (<kbd>) com aspeto simples */
 kbd {
   border: 1px solid var(--site-border);
