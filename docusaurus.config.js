@@ -83,6 +83,11 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+      // imagem mostrada ao partilhar o site nas redes sociais
+      image: 'img/social-card.png',
+      metadata: [
+        {name: 'keywords', content: 'casino, gestão, python, consola, sqlite, crud'},
+      ],
       colorMode: {
         respectPrefersColorScheme: true, // segue o tema claro/escuro do sistema
       },
@@ -112,7 +117,33 @@ const config = {
         ],
       },
       footer: {
-        copyright: `© ${new Date().getFullYear()} Gestão do Casino`,
+        style: 'light',
+        links: [
+          {
+            title: 'Documentação',
+            items: [
+              {label: 'Introdução', to: '/docs/intro'},
+              {label: 'Instalação', to: '/docs/instalacao'},
+              {label: 'Módulos', to: '/docs/modulos'},
+              {label: 'Perguntas frequentes', to: '/docs/faq'},
+            ],
+          },
+          {
+            title: 'Projeto',
+            items: [
+              {label: 'Blog', to: '/blog'},
+              {label: 'Sobre', to: '/sobre'},
+              {label: 'GitHub', href: SITE_REPO_URL},
+            ],
+          },
+          {
+            title: 'Universidade',
+            items: [
+              {label: 'ISE — Universidade do Algarve', href: 'https://ise.ualg.pt'},
+            ],
+          },
+        ],
+        copyright: `© ${new Date().getFullYear()} Gestão do Casino · Projeto académico ISE / UAlg`,
       },
       docs: {
         sidebar: {
