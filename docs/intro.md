@@ -39,6 +39,10 @@ Cada módulo implementa as quatro operações **CRUD** — criar, consultar, atu
 | Funcionário | Regista clientes, depósitos e levantamentos |
 | Croupier | Conduz as sessões de jogo e regista as apostas |
 
+:::info[Projeto académico]
+A aplicação foi desenvolvida na unidade curricular *Ambientes de Desenvolvimento Colaborativo* do Instituto Superior de Engenharia da Universidade do Algarve. Saiba mais na página [Sobre](/sobre).
+:::
+
 ## Próximos passos
 
 1. [Instale e execute](./instalacao.mdx) a aplicação.

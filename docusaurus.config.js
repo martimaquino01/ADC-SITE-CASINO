@@ -102,6 +102,7 @@ const config = {
             label: 'Documentação',
           },
           {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/sobre', label: 'Sobre', position: 'left'},
           {
             href: SITE_REPO_URL,
             position: 'right',
