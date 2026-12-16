@@ -139,12 +139,12 @@ a.card:hover {
   margin-bottom: var(--ifm-leading);
 }
 
-/* Cabeçalho das tabelas destacado com a cor de superfície */
-.markdown table thead tr {
+/* Tabelas sem riscas, com o cabeçalho na cor de superfície */
+table thead tr {
   background-color: var(--site-surface);
 }
 
-.markdown table tr:nth-child(2n) {
+table tr:nth-child(2n) {
   background-color: transparent;
 }
 
