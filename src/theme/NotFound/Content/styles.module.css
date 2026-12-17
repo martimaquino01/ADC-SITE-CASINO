@@ -1,28 +1,4 @@
+/* Mesma largura de coluna das páginas soltas */
 .page {
-  max-width: 36rem;
-  padding: 6rem var(--ifm-spacing-horizontal);
-  text-align: center;
-}
-
-/* Mensagem da aplicação, como se tivesse saído do terminal */
-.message {
-  display: inline-block;
-  margin-bottom: 1.5rem;
-  padding: 0.35rem 0.75rem;
-  border: 1px solid var(--site-border);
-  background-color: var(--site-surface);
-  color: var(--ifm-color-primary);
-}
-
-.text {
-  color: var(--site-muted);
-}
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 1.5rem;
-  margin-top: 2rem;
+  max-width: 44rem;
 }
