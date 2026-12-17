@@ -29,8 +29,7 @@ npm run serve    # servir localmente o site gerado
 │   └── tecnico/           # arquitetura, base de dados e segurança
 ├── i18n/pt-PT/            # traduções da interface em falta no Docusaurus
 ├── src/
-│   ├── components/        # componentes React da página inicial
-│   ├── css/custom.css     # tema global (cores, tipografia)
+│   ├── css/custom.css     # tema global: cores, tipografia, sem negrito nem animações
 │   ├── pages/             # página inicial e página "Sobre"
 │   └── theme/             # componentes do tema personalizados (página 404)
 ├── static/img/            # logótipo e imagem de partilha social
