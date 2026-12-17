@@ -1,0 +1,40 @@
+{
+  "theme.admonition.note": {"message": "nota"},
+  "theme.admonition.tip": {"message": "dica"},
+  "theme.admonition.info": {"message": "info"},
+  "theme.admonition.warning": {"message": "aviso"},
+  "theme.admonition.caution": {"message": "cuidado"},
+  "theme.admonition.danger": {"message": "perigo"},
+
+  "theme.TOCCollapsible.toggleButtonLabel": {"message": "Nesta página"},
+  "theme.BackToTopButton.buttonAriaLabel": {"message": "Voltar ao topo"},
+  "theme.CodeBlock.wordWrapToggle": {"message": "Alternar quebra de linha"},
+  "theme.IconExternalLink.ariaLabel": {"message": "(abre num novo separador)"},
+  "theme.NavBar.navAriaLabel": {"message": "Principal"},
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {"message": "← Voltar ao menu principal"},
+
+  "theme.colorToggle.ariaLabel": {"message": "Alternar entre modo claro e escuro (atual: {mode})"},
+  "theme.colorToggle.ariaLabel.mode.dark": {"message": "modo escuro"},
+  "theme.colorToggle.ariaLabel.mode.light": {"message": "modo claro"},
+  "theme.colorToggle.ariaLabel.mode.system": {"message": "modo do sistema"},
+
+  "theme.docs.breadcrumbs.home": {"message": "Página inicial"},
+  "theme.docs.breadcrumbs.navAriaLabel": {"message": "Navegação estrutural"},
+  "theme.docs.sidebar.navAriaLabel": {"message": "Barra lateral da documentação"},
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {"message": "Fechar a barra de navegação"},
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {"message": "Abrir ou fechar a barra de navegação"},
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {"message": "Abrir a categoria '{label}'"},
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {"message": "Fechar a categoria '{label}'"},
+  "theme.docs.DocCard.categoryDescription.plurals": {"message": "1 item|{count} itens"},
+  "theme.docs.tagDocListPageTitle": {"message": "{nDocsTagged} com \"{tagName}\""},
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {"message": "Um documento|{count} documentos"},
+
+  "theme.blog.archive.title": {"message": "Arquivo"},
+  "theme.blog.archive.description": {"message": "Arquivo"},
+  "theme.blog.authorsList.pageTitle": {"message": "Autores"},
+  "theme.blog.author.noPosts": {"message": "Este autor ainda não escreveu nenhum artigo."},
+  "theme.blog.post.readMoreLabel": {"message": "Ler mais sobre {title}"},
+  "theme.blog.sidebar.navAriaLabel": {"message": "Artigos recentes do blog"},
+  "theme.tags.tagsListLabel": {"message": "Etiquetas:"},
+  "theme.tags.tagsPageTitle": {"message": "Etiquetas"}
+}

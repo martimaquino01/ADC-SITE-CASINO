@@ -1,0 +1,14 @@
+# Formatação comum a todos os editores da equipa: https://editorconfig.org
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Em markdown, dois espaços no fim da linha forçam uma quebra de linha
+[*.{md,mdx}]
+trim_trailing_whitespace = false

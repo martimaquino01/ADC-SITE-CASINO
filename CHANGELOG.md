@@ -1,0 +1,19 @@
+# Registo de alterações
+
+Todas as alterações relevantes do site são registadas aqui.
+O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/) e as versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-PT/).
+
+## [1.0.0] — 2026-12-14
+
+### Adicionado
+
+- Página inicial com terminal animado, módulos, pontos fortes e arranque rápido.
+- Documentação: introdução, instalação, primeiros passos e perguntas frequentes.
+- Guias dos quatro módulos: funcionários, clientes, jogos e mesas, finanças.
+- Documentação técnica: arquitetura, base de dados (diagrama ER) e segurança.
+- Blog com três artigos, autores, etiquetas e feeds RSS/Atom.
+- Página "Sobre" com o contexto académico do projeto.
+- Tema minimalista com modo claro e escuro, logótipo e imagem de partilha social.
+- Tradução para pt-PT das mensagens da interface em falta.
+- Página 404 personalizada.
+- Publicação automática no GitHub Pages, modelos de *issues* e de *pull requests*.

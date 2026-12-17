@@ -1,0 +1,173 @@
+/**
+ * Estilos globais do site.
+ * Tema minimalista: tons neutros com o verde da mesa de jogo como cor principal.
+ * Variáveis do Infima (framework CSS do Docusaurus): https://infima.dev
+ */
+
+/* ---------- Tema claro ---------- */
+:root {
+  /* cor principal e respetivas variações */
+  --ifm-color-primary: #0e7c5a;
+  --ifm-color-primary-dark: #0d7051;
+  --ifm-color-primary-darker: #0c694d;
+  --ifm-color-primary-darkest: #0a573f;
+  --ifm-color-primary-light: #0f8863;
+  --ifm-color-primary-lighter: #108f68;
+  --ifm-color-primary-lightest: #12a176;
+
+  /* tipografia: fontes do sistema, sem pedidos externos */
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --ifm-font-family-monospace: ui-monospace, 'Cascadia Code', 'JetBrains Mono',
+    SFMono-Regular, Menlo, Consolas, monospace;
+  --ifm-line-height-base: 1.65;
+  --ifm-code-font-size: 90%;
+
+  /* cores auxiliares usadas pelos componentes */
+  --site-surface: #f6f8f7;
+  --site-border: #e3e8e6;
+  --site-muted: #5b6662;
+
+  --ifm-navbar-shadow: none;
+  --ifm-footer-background-color: transparent;
+  --ifm-toc-border-color: var(--site-border);
+  --ifm-hr-background-color: var(--site-border);
+  --docusaurus-highlighted-code-line-bg: rgb(14 124 90 / 0.1);
+}
+
+/* ---------- Tema escuro ---------- */
+[data-theme='dark'] {
+  --ifm-color-primary: #34d399;
+  --ifm-color-primary-dark: #2ccc90;
+  --ifm-color-primary-darker: #29c088;
+  --ifm-color-primary-darkest: #229e70;
+  --ifm-color-primary-light: #4ed9a6;
+  --ifm-color-primary-lighter: #5bdcad;
+  --ifm-color-primary-lightest: #80e4bf;
+
+  --ifm-background-color: #0d1110;
+  --ifm-background-surface-color: #0d1110;
+
+  --site-surface: #131917;
+  --site-border: #222b28;
+  --site-muted: #9aa5a1;
+
+  /* fundos das admonições mais discretos no modo escuro */
+  --ifm-color-secondary-contrast-background: rgb(255 255 255 / 0.05);
+  --ifm-color-success-contrast-background: rgb(52 211 153 / 0.08);
+  --ifm-color-info-contrast-background: rgb(84 199 236 / 0.08);
+  --ifm-color-warning-contrast-background: rgb(255 186 0 / 0.08);
+  --ifm-color-danger-contrast-background: rgb(250 56 62 / 0.08);
+
+  --docusaurus-highlighted-code-line-bg: rgb(52 211 153 / 0.12);
+}
+
+/* ---------- Base ---------- */
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background-color: rgb(14 124 90 / 0.2);
+}
+
+/* ---------- Navbar e rodapé: linhas finas em vez de sombras ---------- */
+.navbar {
+  border-bottom: 1px solid var(--site-border);
+}
+
+.footer {
+  border-top: 1px solid var(--site-border);
+}
+
+/* Ícone do GitHub na navbar (o link não tem texto, só o ícone) */
+.header-github-link::before {
+  content: '';
+  display: flex;
+  width: 22px;
+  height: 22px;
+  background-color: var(--ifm-navbar-link-color);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z'/%3E%3C/svg%3E")
+    no-repeat center / contain;
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.header-github-link:hover::before {
+  background-color: var(--ifm-navbar-link-hover-color);
+}
+
+/* ---------- Conteúdo em markdown ---------- */
+/* Sem ligaduras no código: o output do terminal aparece tal como é (ex.: "->") */
+code,
+pre {
+  font-variant-ligatures: none;
+}
+
+/* Blocos de código com contorno discreto em vez de sombra */
+.theme-code-block {
+  border: 1px solid var(--site-border);
+  box-shadow: none;
+}
+
+/* Admonições sem sombra */
+.alert {
+  --ifm-alert-shadow: none;
+}
+
+/* Blocos <details> neutros, com a seta na cor principal */
+.markdown details {
+  --ifm-alert-background-color: var(--site-surface);
+  --ifm-alert-background-color-highlight: transparent;
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--site-border);
+  --docusaurus-details-decoration-color: var(--ifm-color-primary);
+}
+
+/* Cartões dos índices de categoria: contorno fino, realçado ao passar o rato */
+a.card {
+  border: 1px solid var(--site-border);
+  box-shadow: none;
+}
+
+a.card:hover {
+  border-color: var(--ifm-color-primary);
+}
+
+/* Espaço entre os diagramas Mermaid e o texto seguinte */
+.docusaurus-mermaid-container {
+  margin-bottom: var(--ifm-leading);
+}
+
+/* Tabelas sem riscas, com o cabeçalho na cor de superfície */
+table thead tr {
+  background-color: var(--site-surface);
+}
+
+table tr:nth-child(2n) {
+  background-color: transparent;
+}
+
+/* ---------- Blog ---------- */
+/* Títulos das listas de artigos: mais contidos e na cor dos títulos */
+.blog-wrapper article > header h2 {
+  font-size: 2rem;
+}
+
+.blog-wrapper article > header h2 a {
+  color: var(--ifm-heading-color);
+}
+
+.blog-wrapper article > header h2 a:hover {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+/* Teclas (<kbd>) com aspeto simples */
+kbd {
+  border: 1px solid var(--site-border);
+  border-bottom-width: 2px;
+  box-shadow: none;
+  background-color: var(--site-surface);
+}

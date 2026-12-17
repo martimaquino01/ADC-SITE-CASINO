@@ -1,0 +1,35 @@
+name: Erro no site
+description: Algo no site não funciona ou está incorreto.
+title: "[Erro] "
+labels: [bug]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+      description: Endereço ou nome da página onde está o problema.
+      placeholder: /docs/instalacao
+    validations:
+      required: true
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que acontece?
+      description: Descreva o problema e, se possível, os passos para o reproduzir.
+    validations:
+      required: true
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que devia acontecer?
+
+  - type: dropdown
+    id: tema
+    attributes:
+      label: Tema
+      options:
+        - Claro
+        - Escuro
+        - Ambos
