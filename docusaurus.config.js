@@ -4,6 +4,9 @@
 
 import {themes as prismThemes} from 'prism-react-renderer';
 
+const SITE_TITLE = 'Gestão do Casino';
+const COPYRIGHT = `© ${new Date().getFullYear()} ${SITE_TITLE}`;
+
 // Repositório do site no GitHub (usado na publicação e nos links)
 const GITHUB_USER = 'martimaquino01';
 const SITE_REPO = 'ADC-SITE-CASINO';
@@ -11,7 +14,7 @@ const SITE_REPO_URL = `https://github.com/${GITHUB_USER}/${SITE_REPO}`;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Gestão do Casino',
+  title: SITE_TITLE,
   tagline: 'Todo o casino, numa só consola.',
   favicon: 'img/logo.svg',
 
@@ -64,8 +67,8 @@ const config = {
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true, // feeds legíveis também no browser
-            title: 'Gestão do Casino — Blog',
-            copyright: `© ${new Date().getFullYear()} Gestão do Casino`,
+            title: `${SITE_TITLE} — Blog`,
+            copyright: COPYRIGHT,
           },
           // regras que mantêm o blog consistente: etiquetas e autores só
           // dos ficheiros tags.yml e authors.yml, e resumo em todos os artigos
@@ -92,9 +95,9 @@ const config = {
         respectPrefersColorScheme: true, // segue o tema claro/escuro do sistema
       },
       navbar: {
-        title: 'Gestão do Casino',
+        title: SITE_TITLE,
         logo: {
-          alt: 'Logótipo da Gestão do Casino',
+          alt: `Logótipo da ${SITE_TITLE}`,
           src: 'img/logo.svg',
           width: 28,
           height: 28,
@@ -143,7 +146,7 @@ const config = {
             ],
           },
         ],
-        copyright: `© ${new Date().getFullYear()} Gestão do Casino · Projeto académico ISE / UAlg`,
+        copyright: `${COPYRIGHT} · Projeto académico ISE / UAlg`,
       },
       docs: {
         sidebar: {

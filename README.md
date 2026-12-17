@@ -31,7 +31,8 @@ npm run serve    # servir localmente o site gerado
 ├── src/
 │   ├── components/        # componentes React da página inicial
 │   ├── css/custom.css     # tema global (cores, tipografia)
-│   └── pages/             # página inicial e página "Sobre"
+│   ├── pages/             # página inicial e página "Sobre"
+│   └── theme/             # componentes do tema personalizados (página 404)
 ├── static/img/            # logótipo e imagem de partilha social
 ├── docusaurus.config.js   # configuração do site
 └── sidebars.js            # barra lateral da documentação
