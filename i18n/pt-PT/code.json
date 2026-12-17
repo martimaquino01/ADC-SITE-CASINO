@@ -1,10 +1,10 @@
 {
-  "theme.admonition.note": {"message": "nota"},
-  "theme.admonition.tip": {"message": "dica"},
-  "theme.admonition.info": {"message": "info"},
-  "theme.admonition.warning": {"message": "aviso"},
-  "theme.admonition.caution": {"message": "cuidado"},
-  "theme.admonition.danger": {"message": "perigo"},
+  "theme.admonition.note": {"message": "Nota"},
+  "theme.admonition.tip": {"message": "Dica"},
+  "theme.admonition.info": {"message": "Info"},
+  "theme.admonition.warning": {"message": "Aviso"},
+  "theme.admonition.caution": {"message": "Cuidado"},
+  "theme.admonition.danger": {"message": "Perigo"},
 
   "theme.TOCCollapsible.toggleButtonLabel": {"message": "Nesta página"},
   "theme.BackToTopButton.buttonAriaLabel": {"message": "Voltar ao topo"},
