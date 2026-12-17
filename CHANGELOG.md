@@ -3,6 +3,19 @@
 Todas as alterações relevantes do site são registadas aqui.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/) e as versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-PT/).
 
+## [1.1.0] — 2026-12-14
+
+### Alterado
+
+- Design mais simples e estático: fonte do sistema, sem negrito, sem sombras e sem animações.
+- Página inicial num só ficheiro, com o menu real da aplicação em vez do terminal animado.
+- Rodapé numa só linha; páginas "Sobre" e 404 numa só coluna.
+- Títulos das admonições com maiúscula inicial.
+
+### Removido
+
+- Componentes React da antiga página inicial (Hero, Terminal, Section, ModuleGrid, Highlights e GetStarted).
+
 ## [1.0.0] — 2026-12-14
 
 ### Adicionado
