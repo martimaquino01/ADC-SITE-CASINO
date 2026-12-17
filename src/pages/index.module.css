@@ -1,0 +1,76 @@
+/* Página inicial: uma coluna central, só texto, linhas finas e código.
+   A largura de 100% impede que o bloco de código alargue a página no telemóvel. */
+.page {
+  width: 100%;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 4rem var(--ifm-spacing-horizontal) 3rem;
+}
+
+.kicker {
+  margin-bottom: 0.75rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+.title {
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+.lead {
+  max-width: 40rem;
+  color: var(--ifm-color-emphasis-800);
+  font-size: 1.15rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 2rem 0 2.5rem;
+}
+
+.section {
+  margin-top: 4rem;
+}
+
+/* Grelha de duas colunas, cada item separado por uma linha fina */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 2.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  padding-top: 1rem;
+  border-top: 1px solid var(--site-border);
+}
+
+.item h3 {
+  margin-bottom: 0.35rem;
+  font-size: 1.1rem;
+}
+
+.item p {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding-top: 2.5rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
