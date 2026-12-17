@@ -124,10 +124,10 @@ erDiagram
 A própria base de dados garante a consistência dos dados:
 
 - **Chaves estrangeiras ativas** (`PRAGMA foreign_keys = ON`) em todas as ligações.
-- **Valores únicos** — NIF e email dos clientes, email e utilizador dos funcionários, nome dos jogos, número das mesas.
+- **Valores únicos**: NIF e email dos clientes, email e utilizador dos funcionários, nome dos jogos, número das mesas.
 - **Restrições `CHECK`** nos estados e tipos permitidos e nos valores positivos:
 
-```sql title="core/db.py — tabela transactions"
+```sql title="core/db.py (tabela transactions)"
 CREATE TABLE IF NOT EXISTS transactions (
     id          INTEGER PRIMARY KEY AUTOINCREMENT,
     customer_id INTEGER REFERENCES customers(id),

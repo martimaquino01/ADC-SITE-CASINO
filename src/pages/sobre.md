@@ -14,9 +14,9 @@ O objetivo foi construir, em equipa, uma aplicação de consola em Python com op
 
 | Fase | Entrega | Resultado |
 | :-- | :-: | :-- |
-| TP1 — Gestão do projeto | 18/10/2026 | *Product backlog* com *user stories*, segundo Agile/Scrum |
-| TP2 — Aplicação | 22/11/2026 | Aplicação em Python, documentada e versionada com Git |
-| TP3 — Site | 20/12/2026 | Este site, construído com Docusaurus |
+| TP1: Gestão do projeto | 18/10/2026 | *Product backlog* com *user stories*, segundo Agile/Scrum |
+| TP2: Aplicação | 22/11/2026 | Aplicação em Python, documentada e versionada com Git |
+| TP3: Site | 20/12/2026 | Este site, construído com Docusaurus |
 
 ## Tecnologias
 
@@ -31,10 +31,10 @@ O objetivo foi construir, em equipa, uma aplicação de consola em Python com op
 
 O código da aplicação e deste site é desenvolvido com o fluxo **Git Flow**:
 
-- `main` — versão publicada, que recebe um *merge* de `develop` em cada nova versão;
-- `develop` — integração do trabalho em curso;
-- `feature/*` — uma funcionalidade por ramo, integrada em `develop` através de *merge*;
-- `fix/*` — correção de erros, integrada em `develop` da mesma forma.
+- `main`: versão publicada, que recebe um *merge* de `develop` em cada nova versão;
+- `develop`: integração do trabalho em curso;
+- `feature/*`: uma funcionalidade por ramo, integrada em `develop` através de *merge*;
+- `fix/*`: correção de erros, integrada em `develop` da mesma forma.
 
 As mensagens de *commit* seguem a convenção *Conventional Commits* (`feat:`, `docs:`, `style:`, `fix:`…).
 

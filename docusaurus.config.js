@@ -83,7 +83,7 @@ const config = {
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true, // feeds legíveis também no browser
-            title: `${SITE_TITLE} — Blog`,
+            title: `Blog da ${SITE_TITLE}`,
             copyright: COPYRIGHT,
           },
           // regras que mantêm o blog consistente: etiquetas e autores só
