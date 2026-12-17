@@ -9,19 +9,14 @@ import styles from './styles.module.css';
  */
 export default function NotFoundContent({className}) {
   return (
-    <main className={clsx('container', styles.page, className)}>
-      <code className={styles.message}>Invalid option.</code>
+    <main className={clsx('container margin-vert--xl', styles.page, className)}>
       <Heading as="h1">Página não encontrada</Heading>
-      <p className={styles.text}>
-        Esta página não existe ou mudou de sítio. Volte ao início ou procure na
-        documentação.
+      <p>
+        <code>Invalid option.</code> Esta página não existe ou mudou de sítio.
       </p>
-      <div className={styles.actions}>
-        <Link className="button button--primary" to="/">
-          Voltar ao início
-        </Link>
-        <Link to="/docs/intro">Documentação →</Link>
-      </div>
+      <p>
+        <Link to="/">Voltar ao início</Link> · <Link to="/docs/intro">Documentação</Link>
+      </p>
     </main>
   );
 }

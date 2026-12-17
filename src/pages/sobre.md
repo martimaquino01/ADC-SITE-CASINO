@@ -1,11 +1,12 @@
 ---
 title: Sobre o projeto
 description: O contexto académico, as fases, as tecnologias e a equipa da Gestão do Casino.
+hide_table_of_contents: true
 ---
 
 # Sobre o projeto
 
-A **Gestão do Casino** foi desenvolvida no âmbito da unidade curricular **Ambientes de Desenvolvimento Colaborativo**, do Instituto Superior de Engenharia da Universidade do Algarve, no ano letivo 2026/2027.
+A **Gestão do Casino** foi desenvolvida no âmbito da unidade curricular **Ambientes de Desenvolvimento Colaborativo**, do [Instituto Superior de Engenharia](https://ise.ualg.pt) da Universidade do Algarve, no ano letivo 2026/2027.
 
 O objetivo foi construir, em equipa, uma aplicação de consola em Python com operações CRUD, aplicando práticas de desenvolvimento colaborativo: gestão ágil, controlo de versões e documentação.
 

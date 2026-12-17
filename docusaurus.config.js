@@ -119,32 +119,14 @@ const config = {
           },
         ],
       },
+      // rodapé simples: uma linha de links e o copyright
       footer: {
         style: 'light',
         links: [
-          {
-            title: 'Documentação',
-            items: [
-              {label: 'Introdução', to: '/docs/intro'},
-              {label: 'Instalação', to: '/docs/instalacao'},
-              {label: 'Módulos', to: '/docs/modulos'},
-              {label: 'Perguntas frequentes', to: '/docs/faq'},
-            ],
-          },
-          {
-            title: 'Projeto',
-            items: [
-              {label: 'Blog', to: '/blog'},
-              {label: 'Sobre', to: '/sobre'},
-              {label: 'GitHub', href: SITE_REPO_URL},
-            ],
-          },
-          {
-            title: 'Universidade',
-            items: [
-              {label: 'ISE — Universidade do Algarve', href: 'https://ise.ualg.pt'},
-            ],
-          },
+          {label: 'Documentação', to: '/docs/intro'},
+          {label: 'Blog', to: '/blog'},
+          {label: 'Sobre', to: '/sobre'},
+          {label: 'GitHub', href: SITE_REPO_URL},
         ],
         copyright: `${COPYRIGHT} · Projeto académico ISE / UAlg`,
       },
