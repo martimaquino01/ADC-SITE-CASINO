@@ -18,8 +18,8 @@ O João Costa chega ao casino e faz o seguinte:
 | :-: | :-- | --: |
 | 1 | Deposita 500 € | 500 € |
 | 2 | Compra 200 € em fichas | 300 € |
-| 3 | Aposta 50 € no Blackjack e ganha 100 € | — |
-| 4 | Aposta 100 € e perde | — |
+| 3 | Aposta 50 € no Blackjack e ganha 100 € | 300 € |
+| 4 | Aposta 100 € e perde | 300 € |
 
 As apostas não mexem no saldo: são registadas na **sessão de jogo**, com o total apostado e o total ganho de cada jogador.
 
@@ -38,7 +38,7 @@ O **resultado da casa** é simplesmente *total apostado − total pago*: 150 €
 
 ## O relatório
 
-No fim do mês, o *Financial report* junta tudo — movimentos de caixa, jogo e despesas:
+No fim do mês, o *Financial report* junta os movimentos de caixa, o jogo e as despesas:
 
 ```text {4,11}
   GAMING

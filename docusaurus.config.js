@@ -47,6 +47,22 @@ const config = {
   },
   themes: ['@docusaurus/theme-mermaid'],
 
+  plugins: [
+    // O Mermaid usa .transition() do d3, que só existe depois de carregado o
+    // d3-transition. Como o d3 se declara sem efeitos secundários, o Rspack
+    // deixava esse módulo de fora e passar o rato nos diagramas dava erro.
+    function d3SideEffects() {
+      return {
+        name: 'd3-side-effects',
+        configureWebpack: () => ({
+          module: {
+            rules: [{test: /[\\/]node_modules[\\/]d3[\\/]/, sideEffects: true}],
+          },
+        }),
+      };
+    },
+  ],
+
   presets: [
     [
       'classic',
@@ -67,7 +83,7 @@ const config = {
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true, // feeds legíveis também no browser
-            title: `${SITE_TITLE} — Blog`,
+            title: `Blog da ${SITE_TITLE}`,
             copyright: COPYRIGHT,
           },
           // regras que mantêm o blog consistente: etiquetas e autores só

@@ -24,9 +24,9 @@ Mas nem todos os *hashes* são iguais:
 
 ## Os três ingredientes
 
-1. **Salt aleatório** — 16 bytes gerados com `os.urandom` para cada palavra-passe. Duas pessoas com a mesma palavra-passe ficam com *hashes* diferentes.
-2. **Muitas iterações** — o PBKDF2 repete o SHA-256 100 000 vezes. Para quem faz login, a diferença é impercetível; para quem tenta adivinhar milhões de palavras-passe, é enorme.
-3. **Comparação em tempo constante** — `hmac.compare_digest` demora sempre o mesmo tempo, para que a duração da resposta não dê pistas.
+1. **Salt aleatório**: 16 bytes gerados com `os.urandom` para cada palavra-passe. Duas pessoas com a mesma palavra-passe ficam com *hashes* diferentes.
+2. **Muitas iterações**: o PBKDF2 repete o SHA-256 100 000 vezes. Para quem faz login, a diferença é impercetível; para quem tenta adivinhar milhões de palavras-passe, é enorme.
+3. **Comparação em tempo constante**: `hmac.compare_digest` demora sempre o mesmo tempo, para que a duração da resposta não dê pistas.
 
 Na base de dados fica apenas algo como `salt$hash`:
 

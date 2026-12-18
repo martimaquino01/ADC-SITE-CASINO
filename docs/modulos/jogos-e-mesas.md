@@ -51,17 +51,17 @@ stateDiagram-v2
 ```
 
 :::note
-Mesas com sessões no histórico não podem ser removidas — mude o estado para `closed`. O estado de uma mesa com uma sessão aberta só muda quando a sessão fecha.
+Mesas com sessões no histórico não podem ser removidas: mude o estado para `closed`. O estado de uma mesa com uma sessão aberta só muda quando a sessão fecha.
 :::
 
 ## Sessões de jogo
 
 Uma sessão representa um período de jogo numa mesa. O ciclo completo é:
 
-1. **Start session** — a mesa tem de estar `available`, o jogo disponível e a mesa com croupier. A mesa passa a `occupied`.
-2. **Add player to session** — só clientes `active`, sem ultrapassar a capacidade da mesa e sem repetir jogadores.
-3. **Record bet** — regista o valor apostado (dentro dos limites do jogo) e o valor ganho (0 se a aposta foi perdida).
-4. **Close session** — fecha a sessão, liberta a mesa e mostra os totais.
+1. **Start session**: a mesa tem de estar `available`, o jogo disponível e a mesa com croupier. A mesa passa a `occupied`.
+2. **Add player to session**: só clientes `active`, sem ultrapassar a capacidade da mesa e sem repetir jogadores.
+3. **Record bet**: regista o valor apostado (dentro dos limites do jogo) e o valor ganho (0 se a aposta foi perdida).
+4. **Close session**: fecha a sessão, liberta a mesa e mostra os totais.
 
 ```text title="Record bet" {8}
   Customer ID | Name       | Total bet | Total won | Result

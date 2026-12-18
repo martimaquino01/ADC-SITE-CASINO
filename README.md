@@ -1,10 +1,10 @@
 ![Logótipo da Gestão do Casino](static/img/logo.svg)
 
-# Gestão do Casino — Site
+# Site da Gestão do Casino
 
 Site de apresentação e documentação do **Casino Management System**, uma aplicação de consola em Python para gerir um casino: funcionários, clientes, jogos, mesas e finanças.
 
-Projeto da unidade curricular *Ambientes de Desenvolvimento Colaborativo* (ISE — Universidade do Algarve), construído com [Docusaurus](https://docusaurus.io/).
+Projeto da unidade curricular *Ambientes de Desenvolvimento Colaborativo* (ISE, Universidade do Algarve), construído com [Docusaurus](https://docusaurus.io/).
 
 ## Requisitos
 
