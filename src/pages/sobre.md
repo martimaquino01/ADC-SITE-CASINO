@@ -40,6 +40,9 @@ As mensagens de *commit* seguem a convenção *Conventional Commits* (`feat:`, `
 
 ## Equipa
 
+- **João Azul**
 - **Martim Aquino**
+- **Rafael Rodrigues**
+- **Vinicius Rodrigues**
 
 Docentes: Pedro Guerreiro e Pedro Santos.
