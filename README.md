@@ -31,7 +31,7 @@ npm run serve    # servir localmente o site gerado
 ├── src/
 │   ├── css/custom.css     # tema global: cores, tipografia, sem negrito nem animações
 │   ├── pages/             # página inicial e página "Sobre"
-│   └── theme/             # componentes do tema personalizados (página 404)
+│   └── theme/             # componentes do tema personalizados (página 404, cartões sem ícone)
 ├── static/img/            # logótipo e imagem de partilha social
 ├── docusaurus.config.js   # configuração do site
 └── sidebars.js            # barra lateral da documentação
