@@ -62,20 +62,32 @@
 }
 
 /* ---------- Base ---------- */
-/* Sem negrito e sem animações em todo o site.
-   As transições ficam com 1 ms (instantâneas) em vez de 0 porque a barra
-   lateral e os <details> só abrem e fecham ao receber o evento de fim. */
+/* Sem negrito e sem animações em todo o site */
 *,
 *::before,
 *::after {
   font-weight: 400 !important;
   animation: none !important;
-  transition-duration: 1ms !important;
-  transition-delay: 0s !important;
+  transition: none !important;
+}
+
+/* Exceção: estes elementos só acabam de abrir ou fechar quando recebem o
+   evento de fim de transição, por isso ficam com uma transição de 1 ms
+   (instantânea). São as categorias da barra lateral e do menu do telemóvel,
+   os <details>, o índice da página no telemóvel e a barra lateral escondida. */
+.menu__list,
+details > div,
+.theme-doc-toc-mobile > div {
+  transition: height 1ms !important;
+}
+
+.theme-doc-sidebar-container {
+  transition: width 1ms !important;
 }
 
 /* Títulos distinguidos só pelo tamanho, numa escala curta */
-.markdown h1:first-child {
+.markdown h1:first-child,
+[class*='generatedIndexPage'] h1 {
   --ifm-h1-font-size: 2rem;
 }
 
