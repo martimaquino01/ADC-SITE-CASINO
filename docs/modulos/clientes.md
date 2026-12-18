@@ -47,17 +47,17 @@ A pesquisa aceita parte do nome, o ID ou o NIF completo.
 
 | Estado | Significado | Pode jogar e movimentar saldo? |
 | :-- | :-- | :-: |
-| `active` | Cliente ativo | ✓ |
-| `suspended` | Suspenso temporariamente | ✗ |
-| `blocked` | Bloqueado | ✗ |
-| `inactive` | Desativado (o histórico mantém-se) | ✗ |
+| `active` | Cliente ativo | Sim |
+| `suspended` | Suspenso temporariamente | Não |
+| `blocked` | Bloqueado | Não |
+| `inactive` | Desativado (o histórico mantém-se) | Não |
 
 ### Desativar ou apagar?
 
 Em *Delete / deactivate customer* há duas ações:
 
-- **Desativar** — muda o estado para `inactive` e mantém todos os registos. É a opção recomendada.
-- **Apagar** — remove o cliente de forma definitiva. Só é possível quando o saldo é 0 € e não existe qualquer histórico.
+- **Desativar**: muda o estado para `inactive` e mantém todos os registos. É a opção recomendada.
+- **Apagar**: remove o cliente de forma definitiva. Só é possível quando o saldo é 0 € e não existe qualquer histórico.
 
 :::info
 Esta regra garante que os registos financeiros do casino ficam sempre completos e corretos.

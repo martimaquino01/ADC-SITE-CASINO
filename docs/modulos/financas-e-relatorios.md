@@ -16,8 +16,8 @@ Todas as alterações ao saldo de um cliente são feitas através de transaçõe
 | :-- | :-- | :-: |
 | `deposit` | *Register deposit* | **+** |
 | `withdrawal` | *Register withdrawal* | **−** |
-| `chip_purchase` | *Buy chips* — o cliente usa saldo para comprar fichas | **−** |
-| `chip_exchange` | *Exchange chips* — o cliente troca fichas por saldo | **+** |
+| `chip_purchase` | *Buy chips*: o cliente usa saldo para comprar fichas | **−** |
+| `chip_exchange` | *Exchange chips*: o cliente troca fichas por saldo | **+** |
 
 Regras aplicadas a todas as transações:
 

@@ -42,7 +42,7 @@ Existem quatro funções predefinidas, que não podem ser apagadas:
 | `employee` | Funcionário (caixa, receção, segurança) |
 | `croupier` | Conduz os jogos nas mesas |
 
-Em *Manage roles and permissions* é possível criar funções novas, alterar a descrição de uma função e apagar funções criadas por si — desde que nenhum funcionário as tenha.
+Em *Manage roles and permissions* é possível criar funções novas, alterar a descrição de uma função e apagar funções criadas por si, desde que nenhum funcionário as tenha.
 
 ## Permissões
 
@@ -50,12 +50,12 @@ O acesso aos módulos é controlado por permissões atribuídas a cada função.
 
 | Permissão | Dá acesso a | admin | manager | employee | croupier |
 | :-- | :-- | :-: | :-: | :-: | :-: |
-| `employees.view` | Consultar funcionários | ✓ | ✓ | | |
-| `employees.manage` | Registar, editar e remover funcionários | ✓ | ✓ | | |
-| `roles.manage` | Funções e permissões | ✓ | | | |
-| `customers.manage` | Módulo de clientes | ✓ | ✓ | ✓ | |
-| `games.manage` | Módulo de jogos e mesas | ✓ | ✓ | | ✓ |
-| `finance.manage` | Módulo de finanças | ✓ | ✓ | ✓ | |
+| `employees.view` | Consultar funcionários | Sim | Sim | | |
+| `employees.manage` | Registar, editar e remover funcionários | Sim | Sim | | |
+| `roles.manage` | Funções e permissões | Sim | | | |
+| `customers.manage` | Módulo de clientes | Sim | Sim | Sim | |
+| `games.manage` | Módulo de jogos e mesas | Sim | Sim | | Sim |
+| `finance.manage` | Módulo de finanças | Sim | Sim | Sim | |
 
 As permissões podem ser concedidas ou retiradas a qualquer função (*Grant permission* e *Revoke permission*), exceto ao `admin`, que tem sempre todas.
 

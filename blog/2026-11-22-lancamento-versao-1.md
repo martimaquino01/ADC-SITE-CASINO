@@ -7,7 +7,7 @@ tags: [lancamento, funcionalidades]
 image: /img/social-card.png
 ---
 
-A primeira versão completa da **Gestão do Casino** está pronta: uma aplicação de consola, em Python, para gerir todo o casino — da receção dos clientes ao relatório financeiro do mês.
+A primeira versão completa da **Gestão do Casino** está pronta: uma aplicação de consola, em Python, para gerir todo o casino, da receção dos clientes ao relatório financeiro do mês.
 
 {/* truncate */}
 
@@ -17,14 +17,14 @@ A primeira versão completa da **Gestão do Casino** está pronta: uma aplicaç�
 
 A aplicação está organizada em quatro módulos, cada um com as operações de criar, consultar, editar e remover:
 
-1. **[Funcionários e acessos](/docs/modulos/funcionarios)** — funcionários, funções e permissões, com login seguro.
-2. **[Clientes e jogadores](/docs/modulos/clientes)** — ficha completa, estados de conta, saldo e histórico.
-3. **[Jogos e mesas](/docs/modulos/jogos-e-mesas)** — jogos com limites de aposta, mesas, croupiers e sessões de jogo.
-4. **[Finanças e relatórios](/docs/modulos/financas-e-relatorios)** — transações, despesas, relatórios e estatísticas.
+1. **[Funcionários e acessos](/docs/modulos/funcionarios)**: funcionários, funções e permissões, com login seguro.
+2. **[Clientes e jogadores](/docs/modulos/clientes)**: ficha completa, estados de conta, saldo e histórico.
+3. **[Jogos e mesas](/docs/modulos/jogos-e-mesas)**: jogos com limites de aposta, mesas, croupiers e sessões de jogo.
+4. **[Finanças e relatórios](/docs/modulos/financas-e-relatorios)**: transações, despesas, relatórios e estatísticas.
 
 ## Porquê na consola?
 
-Uma aplicação de consola é *rápida de abrir*, *fácil de usar só com o teclado* e corre em qualquer computador com Python — sem browser, sem servidor e sem instalar nada.
+Uma aplicação de consola é *rápida de abrir*, *fácil de usar só com o teclado* e corre em qualquer computador com Python, sem browser, sem servidor e sem instalar nada.
 
 > Menos interface, mais casino.
 
