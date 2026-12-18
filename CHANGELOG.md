@@ -3,6 +3,18 @@
 Todas as alterações relevantes do site são registadas aqui.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/) e as versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-PT/).
 
+## [1.1.2] - 2026-12-18
+
+### Corrigido
+
+- Diagramas Mermaid desformatados (nós minúsculos e muito afastados).
+- Emoji antes do título dos cartões nas páginas de índice.
+
+### Alterado
+
+- O site começa sempre no modo claro.
+- Título das páginas de índice com o mesmo tamanho das outras páginas.
+
 ## [1.1.1] - 2026-12-18
 
 ### Corrigido
