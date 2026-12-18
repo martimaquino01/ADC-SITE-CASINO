@@ -3,7 +3,17 @@
 Todas as alterações relevantes do site são registadas aqui.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/) e as versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-PT/).
 
-## [1.1.0] — 2026-12-14
+## [1.1.1] - 2026-12-18
+
+### Corrigido
+
+- Erro "tooltipElem.transition is not a function" ao passar o rato nos diagramas Mermaid.
+
+### Alterado
+
+- Textos com dois pontos em vez de travessões e tabelas com Sim/Não em vez de símbolos.
+
+## [1.1.0] - 2026-12-17
 
 ### Alterado
 
@@ -16,7 +26,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/) e 
 
 - Componentes React da antiga página inicial (Hero, Terminal, Section, ModuleGrid, Highlights e GetStarted).
 
-## [1.0.0] — 2026-12-14
+## [1.0.0] - 2026-12-17
 
 ### Adicionado
 
