@@ -3,6 +3,12 @@
 Todas as alterações relevantes do site são registadas aqui.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/) e as versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-PT/).
 
+## [1.1.3] - 2026-12-18
+
+### Alterado
+
+- Página "Sobre": equipa completa, com João Azul, Rafael Rodrigues e Vinicius Rodrigues.
+
 ## [1.1.2] - 2026-12-18
 
 ### Corrigido
