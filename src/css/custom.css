@@ -86,7 +86,8 @@ details > div,
 }
 
 /* Títulos distinguidos só pelo tamanho, numa escala curta */
-.markdown h1:first-child {
+.markdown h1:first-child,
+[class*='generatedIndexPage'] h1 {
   --ifm-h1-font-size: 2rem;
 }
 
