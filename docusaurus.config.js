@@ -107,8 +107,10 @@ const config = {
       metadata: [
         {name: 'keywords', content: 'casino, gestão, python, consola, sqlite, crud'},
       ],
+      // começa sempre no modo claro; o escuro fica disponível no botão da navbar
       colorMode: {
-        respectPrefersColorScheme: true, // segue o tema claro/escuro do sistema
+        defaultMode: 'light',
+        respectPrefersColorScheme: false,
       },
       navbar: {
         title: SITE_TITLE,
